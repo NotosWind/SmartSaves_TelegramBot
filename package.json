@@ -1,0 +1,19 @@
+{
+  "name": "smartsaves-telegrambot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:bot\" \"npm run dev:frontend\"",
+    "dev:server": "cd server && node index.js",
+    "dev:bot": "cd bot && node index.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd bot && npm install && cd ../server && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
